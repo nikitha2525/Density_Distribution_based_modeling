@@ -44,6 +44,9 @@ Key Observations
 Peaks → high probability regions
 Spread → variance
 Overlap → uncertainty between clusters
+
+
+
 ⚙️ Implementation Breakdown
 Step 1: Initialization
 Randomly initialize:
@@ -60,16 +63,27 @@ Plot:
 Data distribution
 Gaussian density curves
 Observe how curves shift and adapt
+
+
+
 📊 Key Insights
 EM does soft clustering (probabilities, not hard labels)
 Convergence is gradual and iterative
 Density plots give visual proof of learning
 Handles overlapping clusters better than K-Means
+
+
+
 ⚠️ Common Pitfalls
 ❌ Poor initialization → wrong convergence
 ❌ Local optima → not globally optimal
 ❌ Misreading density plots → false conclusions
 🧪 Mini Project
+
+
+
+
+
 💡 Density-Based Modeling using EM
 What was done:
 Initialized Gaussian components
@@ -78,22 +92,38 @@ Visualized density evolution
 Outcome:
 Observed how model parameters adapt
 Understood probabilistic clustering behavior
+
+
+
+
 📁 Tech Stack
 Python
 NumPy
 Matplotlib
 Seaborn
 SciPy
+
+
+
+
 🚨 Hard Truth
 
 If you don’t understand EM,
 you don’t actually understand GMM.
+
+
+
 
 ▶️ How to Run
 git clone <your-repo-link>
 cd <repo-folder>
 pip install -r requirements.txt
 python em_density_model.py
+
+
+
+
+
 📌 Future Improvements
 Implement full GMM from scratch
 Compare EM vs K-Means
